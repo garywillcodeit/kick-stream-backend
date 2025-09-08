@@ -1,0 +1,16 @@
+Hi admin,
+
+@[USERNAME] sent you this message :
+
+--Start message--
+
+[MESSAGE]
+
+--End message--
+
+You can answer him using this email address : [USER EMAIL]
+
+See you soon on https://kick-stream.snappy-ads.com
+
+This message has been automatically sent to you by the Kick Stream platform, on which you are registered.
+Copyright © Kick Stream. For any inquiries, you can contact us via email at contact@kick-stream.snappy-ads.com.

@@ -1,0 +1,15 @@
+Hi @[USERNAME],
+
+You're receiving this email because a request was made to delete your Kick Stream account.
+Please, use the code below to confirm this deletion and ensure the security of the process.
+
+[CODE]
+
+WARNING: This code is only valid for 10 minutes.
+
+If you did not initiate this request, we recommend that you change your password as soon as possible.
+
+See you soon on https://kick-stream.snappy-ads.com
+
+This message has been automatically sent to you by the Kick Stream platform, on which you are registered.
+Copyright © Kick Stream. For any inquiries, you can contact us via email at contact@kick-stream.snappy-ads.com.

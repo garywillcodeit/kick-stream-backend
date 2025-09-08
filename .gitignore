@@ -1,0 +1,8 @@
+node_modules
+config/.env
+generated_thumbnails/
+/private_key.pem
+/public_key.pem
+/tmp
+venv
+__pycache__/

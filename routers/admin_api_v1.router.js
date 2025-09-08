@@ -1,0 +1,36 @@
+const router = require("express").Router();
+const adminAuthRoutes = require("../routes/admin_auth.routes");
+const categoryRoutes = require("../routes/category.routes");
+const videoRoutes = require("../routes/video.routes");
+const initRoutes = require("../routes/init.routes");
+const adminSearchRoutes = require("../routes/admin_search.routes");
+const adminDocsRoutes = require("../routes/admin_docs.routes");
+const requiredAdmin = require("../middlewares/auth/required_admin.middleware");
+const { adminLimiter, loginLimiter } = require("../middlewares/rate_limiter");
+const adminUsersRoutes = require("../routes/admin_users.routes");
+const adminAdminsRoutes = require("../routes/administrator.routes");
+const adminCommentsRoutes = require("../routes/admin_comments.routes");
+const adminSeoRoutes = require("../routes/admin_seo.routes");
+const emailDomainRoutes = require("../routes/email_domain.routes");
+const administratorRoutes = require("../routes/administrator.routes");
+const stateRoutes = require("../routes/state.routes");
+const reportRoutes = require("../routes/admin_report.routes");
+const analyticsRoutes = require("../routes/analytics.routes");
+
+router.use("/auth", adminAuthRoutes);
+router.use("/administrator", administratorRoutes);
+router.use("/video", adminLimiter, requiredAdmin, videoRoutes);
+router.use("/init", adminLimiter, requiredAdmin, initRoutes);
+router.use("/category", adminLimiter, requiredAdmin, categoryRoutes);
+router.use("/user", adminLimiter, requiredAdmin, adminUsersRoutes);
+router.use("/administrators", adminLimiter, requiredAdmin, adminAdminsRoutes);
+router.use("/comments", adminLimiter, requiredAdmin, adminCommentsRoutes);
+router.use("/document", adminLimiter, requiredAdmin, adminDocsRoutes);
+router.use("/search", adminLimiter, requiredAdmin, adminSearchRoutes);
+router.use("/seo", adminLimiter, requiredAdmin, adminSeoRoutes);
+router.use("/email-domain", adminLimiter, requiredAdmin, emailDomainRoutes);
+router.use("/state", adminLimiter, requiredAdmin, stateRoutes);
+router.use("/report", adminLimiter, requiredAdmin, reportRoutes);
+router.use("/analytics", adminLimiter, requiredAdmin, analyticsRoutes);
+
+module.exports = router;

@@ -1,0 +1,43 @@
+{
+  "name": "kick-stream-backend",
+  "version": "1.0.0",
+  "description": "Backend projet of KickStream App",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "nodemon server"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/garywillcodeit/kick-stream-backend.git"
+  },
+  "author": "GVAM Web  Agency",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/garywillcodeit/kick-stream-backend/issues"
+  },
+  "homepage": "https://github.com/garywillcodeit/kick-stream-backend#readme",
+  "dependencies": {
+    "@aws-sdk/client-s3": "^3.726.1",
+    "@aws-sdk/cloudfront-signer": "^3.723.0",
+    "@aws-sdk/s3-request-presigner": "^3.743.0",
+    "axios": "^1.7.9",
+    "bcrypt": "^5.1.1",
+    "cookie-parser": "^1.4.6",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.18.2",
+    "express-rate-limit": "^7.5.0",
+    "express-useragent": "^1.0.15",
+    "he": "^1.2.0",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^8.9.5",
+    "nodemailer": "^6.9.16",
+    "validator": "^13.12.0",
+    "xss-filters": "^1.2.7"
+  },
+  "devDependencies": {
+    "morgan": "^1.10.1",
+    "nodemon": "^3.1.10"
+  }
+}

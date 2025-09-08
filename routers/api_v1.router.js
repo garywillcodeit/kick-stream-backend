@@ -1,0 +1,38 @@
+const router = require("express").Router();
+const authRoutes = require("../routes/auth.routes");
+const userRoutes = require("../routes/user.routes");
+const interactionRoutes = require("../routes/interaction.routes");
+const contentRoutes = require("../routes/content.routes");
+const manageContentsRoutes = require("../routes/manage_contents.routes");
+const profileRoutes = require("../routes/profile.routes");
+const userSearchRoutes = require("../routes/user_search.routes");
+const documentRoutes = require("../routes/document.routes");
+const contactRoutes = require("../routes/contact.routes");
+const checkRoutes = require("../routes/check.routes");
+const uploadRoutes = require("../routes/upload.routes");
+const reportRoutes = require("../routes/report.routes");
+const requiredAuth = require("../middlewares/auth/required_auth.middleware");
+const requiredUser = require("../middlewares/auth/required_user.middleware");
+const verifyAccountCtrl = require("../controllers/ticket/verify_account.controller");
+const checkTicketCtrl = require("../controllers/ticket/check_ticket_reset_password.controller");
+const { navLimiter, emailLimiter } = require("../middlewares/rate_limiter");
+const createVisit = require("../middlewares/create_visit.middleware");
+const userInitController = require("../controllers/initialization/user_init.controller");
+
+router.get("/init", userInitController);
+router.use("/auth", authRoutes);
+router.use("/user", navLimiter, requiredAuth, userRoutes);
+router.use("/profile", navLimiter, requiredUser, profileRoutes);
+router.use("/interaction", navLimiter, interactionRoutes);
+router.use("/content", navLimiter, requiredUser, createVisit, contentRoutes);
+router.use("/manage-content", navLimiter, requiredAuth, manageContentsRoutes);
+router.use("/verify-account", verifyAccountCtrl);
+router.use("/check-ticket", checkTicketCtrl);
+router.use("/search", navLimiter, requiredUser, userSearchRoutes);
+router.use("/document", navLimiter, requiredUser, documentRoutes);
+router.use("/contact", emailLimiter, requiredUser, contactRoutes);
+router.use("/check", checkRoutes);
+router.use("/upload", navLimiter, requiredAuth, uploadRoutes);
+router.use("/report", navLimiter, requiredAuth, reportRoutes);
+
+module.exports = router;
