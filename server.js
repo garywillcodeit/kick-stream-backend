@@ -7,6 +7,7 @@ require("dotenv").config({ path: "./config/.env" });
 const apiV1Router = require("./routers/api_v1.router");
 const adminApiV1Router = require("./routers/admin_api_v1.router");
 const checkMaintenanceMode = require("./middlewares/check_maintenance_mode");
+const healtCtrl = require("./controllers/health.controller");
 
 const app = express();
 
@@ -32,9 +33,12 @@ app.use(cookieParser());
 app.use(express.json());
 app.use(useragent.express());
 
+//HEALTH
+app.get("/health", healtCtrl);
+
 // ROUTES
 app.use("/api/v1", apiV1Router);
-app.use("/api/admin/v1", adminApiV1Router);
+app.use("/api/admin/v1", adminApiV1Router); // COMPLETE UPDATE IS NEEDED FOR ADMIN ROUTES
 
 mongoose
   .connect(process.env.DB_ACCESS)

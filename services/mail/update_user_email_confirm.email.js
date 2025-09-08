@@ -29,7 +29,7 @@ const confirmUpdateEmailSenderEmail = async (user) => {
     const transporter = emailTransporter();
 
     const message = {
-      from: `Kick Stream <${process.env.KICK_STREAM_CONTACT_EMAIL}>`,
+      from: `Kick Stream <${process.env.CONTACT_EMAIL}>`,
       to: email,
       subject: "Confirmation of email update",
       html: emailHtml,

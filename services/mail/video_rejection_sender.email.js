@@ -31,7 +31,7 @@ const videoRejectionEmailSender = async (data) => {
     const transporter = emailTransporter();
 
     const message = {
-      from: `Kick Stream <${process.env.KICK_STREAM_CONTACT_EMAIL}>`,
+      from: `Kick Stream <${process.env.CONTACT_EMAIL}>`,
       to: email,
       subject: "Deletion of your video - Kick Stream",
       html: emailHtml,

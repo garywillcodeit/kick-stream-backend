@@ -36,7 +36,7 @@ const loginEmailSender = async (user, req) => {
     const transporter = emailTransporter();
 
     const message = {
-      from: `Kick Stream <${process.env.KICK_STREAM_CONTACT_EMAIL}>`,
+      from: `Kick Stream <${process.env.CONTACT_EMAIL}>`,
       to: user.email,
       subject: "New login to Kick Stream",
       html: emailHtml,

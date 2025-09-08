@@ -45,7 +45,7 @@ const accountVerificationEmailSender = async (user) => {
     const transporter = emailTransporter();
 
     const message = {
-      from: `Kick Stream <${process.env.KICK_STREAM_CONTACT_EMAIL}>`,
+      from: `Kick Stream <${process.env.CONTACT_EMAIL}>`,
       to: user.email,
       subject: "Email address verification",
       html: emailHtml,

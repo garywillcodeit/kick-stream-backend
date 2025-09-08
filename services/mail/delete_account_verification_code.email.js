@@ -29,7 +29,7 @@ const deleteAccountVerificationCode = async (user, code) => {
     const transporter = emailTransporter();
 
     const message = {
-      from: `Kick Stream <${process.env.KICK_STREAM_CONTACT_EMAIL}>`,
+      from: `Kick Stream <${process.env.CONTACT_EMAIL}>`,
       to: email,
       subject: "Verification code for account deleting",
       html: emailHtml,

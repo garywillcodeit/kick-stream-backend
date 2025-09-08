@@ -11,8 +11,8 @@ const emailTransporter = () => {
       minVersion: "TLSv1.2",
     },
     auth: {
-      user: process.env.KICK_STREAM_CONTACT_EMAIL,
-      pass: process.env.KICK_STREAM_CONTACT_PASSWORD,
+      user: process.env.CONTACT_EMAIL,
+      pass: process.env.CONTACT_PASSWORD,
     },
   });
 };

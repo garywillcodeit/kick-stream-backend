@@ -57,8 +57,8 @@ const contactUsEmail = async (data) => {
     const transporter = emailTransporter();
 
     const msgToAdmin = {
-      from: `Kick Stream <${process.env.KICK_STREAM_CONTACT_EMAIL}>`,
-      to: process.env.KICK_STREAM_CONTACT_EMAIL,
+      from: `Kick Stream <${process.env.CONTACT_EMAIL}>`,
+      to: process.env.CONTACT_EMAIL,
       replyTo: email,
       subject,
       html: emailHtmlToAdmin,
@@ -66,7 +66,7 @@ const contactUsEmail = async (data) => {
     };
 
     const msgToUser = {
-      from: `Kick Stream <${process.env.KICK_STREAM_CONTACT_EMAIL}>`,
+      from: `Kick Stream <${process.env.CONTACT_EMAIL}>`,
       to: email,
       subject: "Your message has been sent",
       html: emailHtmlToUser,

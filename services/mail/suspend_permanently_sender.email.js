@@ -27,7 +27,7 @@ const suspendPermanentlyEmailSender = async (data) => {
     const transporter = emailTransporter();
 
     const message = {
-      from: `Kick Stream <${process.env.KICK_STREAM_CONTACT_EMAIL}>`,
+      from: `Kick Stream <${process.env.CONTACT_EMAIL}>`,
       to: email,
       subject: "Suspension of your account - Kick Stream",
       html: emailHtml,
