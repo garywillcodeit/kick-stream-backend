@@ -1,6 +1,6 @@
 # Kick Stream Backend
 
-[![Live API](https://img.shields.io/badge/api-online-green.svg)](https://api.kick-stream.agence-gvam.fr)
+[![Live API](https://img.shields.io/badge/api-online-green.svg)](https://api.kick-stream.agence-gvam.fr/api)
 
 This is the backend for **KickStream**, a TikTok-style PWA dedicated to football content. It provides the core API for **user management, authentication, media upload & validation and processing workflow supervision**.
 
